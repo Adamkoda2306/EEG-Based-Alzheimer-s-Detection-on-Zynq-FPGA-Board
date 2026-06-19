@@ -26,8 +26,7 @@
 <br/>
 
 > **A complete end-to-end Machine Learning to FPGA deployment pipeline —**  
-> from raw EEG signals to real-time Alzheimer's classification on hardware,  
-> with zero processor involvement during inference.
+> from raw EEG signals to real-time Alzheimer's classification on hardware
 
 <br/>
 
